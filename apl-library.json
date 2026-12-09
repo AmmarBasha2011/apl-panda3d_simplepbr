@@ -1,20 +1,20 @@
 {
-  "name": "panda3d_simplepbr",
-  "package": "panda3d-simplepbr",
-  "version": "1.0.0",
-  "title": "مكتبة panda3d_simplepbr — مكتبة simplepbr للغة APL للغة APL",
-  "description": "مكتبة simplepbr للغة APL. كلمات عربية للغة APL تلف حزمة simplepbr.",
-  "entry": "panda3d_simplepbr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "panda3d-simplepbr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "panda3d_simplepbr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-panda3d_simplepbr"
+ "name": "panda3d_simplepbr",
+ "package": "panda3d-simplepbr",
+ "version": "1.0.0",
+ "title": "مكتبة panda3d_simplepbr للغة APL",
+ "description": "مكتبة simplepbr للغة APL. كلمات عربية للغة APL تلف حزمة simplepbr.",
+ "entry": "panda3d_simplepbr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "panda3d-simplepbr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "panda3d_simplepbr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-panda3d_simplepbr"
 }
