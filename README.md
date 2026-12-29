@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة panda3d_simplepbr للغة APL
 
 مكتبة simplepbr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simplepbr`.
